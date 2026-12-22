@@ -13,7 +13,7 @@ This project introduces basic electronic circuits, digital outputs, and Arduino 
 
 ## Project Demonstration
 
-![LED Blinking Circuit](images/circuit.jpg)
+[View Circuit Photo](images/circuit.jpg)
 
 ## Components Used
 
