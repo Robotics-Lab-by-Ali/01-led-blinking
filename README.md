@@ -13,7 +13,7 @@ This project introduces basic electronic circuits, digital outputs, and Arduino 
 
 ## Project Demonstration
 
-[View Circuit Photo](images/circuit.jpg)
+[View Circuit Photo](images/circuit.jpeg)
 
 ## Components Used
 
